@@ -22,6 +22,9 @@ published to the website. It lives in the repo only.
 | [`lockscreen/lockscreen-iphone-14-plus-1284x2778.png`](lockscreen/lockscreen-iphone-14-plus-1284x2778.png)       | Lock Screen wallpaper, iPhone 14 Plus.                                                                           |
 | [`lockscreen/lockscreen-iphone-15-pro-max-1290x2796.png`](lockscreen/lockscreen-iphone-15-pro-max-1290x2796.png) | Lock Screen wallpaper, iPhone 15 Pro Max.                                                                        |
 | [`lockscreen/lockscreen-iphone-18-pro-max-1320x2868.png`](lockscreen/lockscreen-iphone-18-pro-max-1320x2868.png) | Lock Screen wallpaper, iPhone 18 Pro Max.                                                                        |
+| [`qr-screen/qr-screen-iphone-14-plus-1284x2778.png`](qr-screen/qr-screen-iphone-14-plus-1284x2778.png)           | Full-screen QR for iPhone 14 Plus: open from Photos and let people scan.                                         |
+| [`qr-screen/qr-screen-iphone-15-pro-max-1290x2796.png`](qr-screen/qr-screen-iphone-15-pro-max-1290x2796.png)     | Full-screen QR for iPhone 15 Pro Max.                                                                            |
+| [`qr-screen/qr-screen-iphone-18-pro-max-1320x2868.png`](qr-screen/qr-screen-iphone-18-pro-max-1320x2868.png)     | Full-screen QR for iPhone 18 Pro Max.                                                                            |
 | [`screenshots/`](screenshots/)                                                                                   | How the card, WeChat sheet and QR page look on iPhone.                                                           |
 
 Every QR image here was decoded and checked to read `https://xcmg.alan.one`.
