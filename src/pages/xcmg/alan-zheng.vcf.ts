@@ -14,6 +14,12 @@ const esc = (value: string) =>
 
 export const GET: APIRoute = ({ site }) => {
   const pageUrl = new URL(card.path, site).href;
+  // WhatsApp finds people by the numbers saved in the address book, so when
+  // WhatsApp runs on a different number it goes in as a second, labelled
+  // phone. The item1./X-ABLabel grouping is Apple's custom-label syntax;
+  // Android imports the number and ignores the label.
+  const whatsappTel = card.whatsapp ? `+${card.whatsapp}` : "";
+  const extraWhatsapp = whatsappTel && whatsappTel !== card.phone;
 
   const lines = [
     "BEGIN:VCARD",
@@ -23,6 +29,8 @@ export const GET: APIRoute = ({ site }) => {
     `ORG:${esc(card.org)}`,
     `TITLE:${esc(card.title)}`,
     card.phone ? `TEL;TYPE=CELL,VOICE:${card.phone}` : null,
+    extraWhatsapp ? `item1.TEL;TYPE=CELL:${whatsappTel}` : null,
+    extraWhatsapp ? "item1.X-ABLabel:WhatsApp" : null,
     `EMAIL;TYPE=INTERNET,WORK:${card.email}`,
     `URL:${pageUrl}`,
     `X-SOCIALPROFILE;TYPE=linkedin:${card.linkedin}`,
